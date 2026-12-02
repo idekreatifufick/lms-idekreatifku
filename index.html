@@ -212,11 +212,11 @@
     }
 
 
-    /* Ocean Teal 3D Surface Overrides (Menjaga 100% struktur & fungsi tetap utuh) */
-    #app-viewport .bg-white,
-    #modal-panel.bg-white,
-    #app-viewport .bg-white\/90,
-    #app-viewport .bg-white\/95 {
+    /* Ocean Teal 3D Surface Overrides (Menjaga 100% struktur & fungsi tetap utuh - Dark Mode Only) */
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel.bg-white,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-white\/90,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(8, 39, 58, 0.84), rgba(4, 23, 36, 0.92)) !important;
       backdrop-filter: blur(18px) !important;
       -webkit-backdrop-filter: blur(18px) !important;
@@ -226,39 +226,39 @@
     }
 
 
-    #app-viewport .bg-slate-50,
-    #app-viewport .bg-slate-50\/70,
-    #app-viewport .bg-slate-50\/80,
-    #app-viewport .bg-slate-100,
-    #modal-panel .bg-slate-50,
-    #modal-panel .bg-slate-100 {
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-slate-50\/70,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-slate-50\/80,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel .bg-slate-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel .bg-slate-100 {
       background: rgba(6, 31, 48, 0.78) !important;
       border-color: rgba(34, 211, 238, 0.22) !important;
       color: #E2E8F0 !important;
     }
 
 
-    #app-viewport .bg-sky-50,
-    #app-viewport .bg-indigo-50,
-    #app-viewport .bg-indigo-50\/60,
-    #app-viewport .bg-indigo-50\/70,
-    #app-viewport .bg-indigo-50\/80,
-    #app-viewport .bg-blue-50,
-    #app-viewport .bg-blue-50\/70,
-    #app-viewport .bg-amber-50,
-    #app-viewport .bg-amber-50\/60,
-    #app-viewport .bg-amber-50\/70,
-    #app-viewport .bg-purple-50,
-    #app-viewport .bg-purple-50\/50,
-    #app-viewport .bg-emerald-50,
-    #app-viewport .bg-emerald-50\/30,
-    #app-viewport .bg-teal-50,
-    #app-viewport .bg-teal-50\/40,
-    #app-viewport .bg-teal-50\/60,
-    #app-viewport .bg-teal-50\/70,
-    #modal-panel .bg-purple-50\/90,
-    #modal-panel .bg-blue-50\/90,
-    #modal-panel .bg-indigo-50\/50 {
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-sky-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-indigo-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-indigo-50\/60,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-indigo-50\/70,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-indigo-50\/80,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-blue-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-blue-50\/70,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-amber-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-amber-50\/60,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-amber-50\/70,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-purple-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-purple-50\/50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-emerald-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-emerald-50\/30,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-teal-50,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-teal-50\/40,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-teal-50\/60,
+    #lms-app-wrapper:not([data-color-mode="light"]) #app-viewport .bg-teal-50\/70,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel .bg-purple-50\/90,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel .bg-blue-50\/90,
+    #lms-app-wrapper:not([data-color-mode="light"]) #modal-panel .bg-indigo-50\/50 {
       background: linear-gradient(135deg, rgba(10, 48, 70, 0.78), rgba(6, 32, 50, 0.88)) !important;
       border-color: rgba(34, 211, 238, 0.30) !important;
       color: #E2E8F0 !important;
@@ -413,16 +413,16 @@
       background: rgba(12, 8, 26, 0.95) !important;
       border-top: 1px solid rgba(168, 85, 247, 0.35) !important;
     }
-    #lms-app-wrapper[data-theme="cyber-purple"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-theme="cyber-purple"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="cyber-purple"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-theme="cyber-purple"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-theme="cyber-purple"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-theme="cyber-purple"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(26, 16, 52, 0.86), rgba(15, 9, 32, 0.92)) !important;
       border-color: rgba(168, 85, 247, 0.30) !important;
       box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.55), 0 0 16px rgba(147, 51, 234, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
     }
-    #lms-app-wrapper[data-theme="cyber-purple"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-theme="cyber-purple"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="cyber-purple"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-theme="cyber-purple"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-theme="cyber-purple"] #modal-panel .bg-slate-50 {
       background: rgba(22, 13, 44, 0.80) !important;
       border-color: rgba(168, 85, 247, 0.22) !important;
@@ -451,16 +451,16 @@
       background: rgba(3, 22, 15, 0.95) !important;
       border-top: 1px solid rgba(52, 211, 153, 0.35) !important;
     }
-    #lms-app-wrapper[data-theme="emerald-forest"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-theme="emerald-forest"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="emerald-forest"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-theme="emerald-forest"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-theme="emerald-forest"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-theme="emerald-forest"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(8, 42, 28, 0.86), rgba(4, 25, 17, 0.92)) !important;
       border-color: rgba(52, 211, 153, 0.30) !important;
       box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.55), 0 0 16px rgba(16, 185, 129, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
     }
-    #lms-app-wrapper[data-theme="emerald-forest"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-theme="emerald-forest"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="emerald-forest"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-theme="emerald-forest"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-theme="emerald-forest"] #modal-panel .bg-slate-50 {
       background: rgba(6, 32, 22, 0.80) !important;
       border-color: rgba(52, 211, 153, 0.22) !important;
@@ -489,16 +489,16 @@
       background: rgba(26, 7, 14, 0.95) !important;
       border-top: 1px solid rgba(251, 113, 133, 0.35) !important;
     }
-    #lms-app-wrapper[data-theme="sunset-ruby"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-theme="sunset-ruby"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="sunset-ruby"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-theme="sunset-ruby"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-theme="sunset-ruby"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-theme="sunset-ruby"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(48, 14, 25, 0.86), rgba(28, 7, 15, 0.92)) !important;
       border-color: rgba(251, 113, 133, 0.30) !important;
       box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.55), 0 0 16px rgba(244, 63, 94, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
     }
-    #lms-app-wrapper[data-theme="sunset-ruby"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-theme="sunset-ruby"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="sunset-ruby"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-theme="sunset-ruby"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-theme="sunset-ruby"] #modal-panel .bg-slate-50 {
       background: rgba(36, 10, 19, 0.80) !important;
       border-color: rgba(251, 113, 133, 0.22) !important;
@@ -527,16 +527,16 @@
       background: rgba(4, 18, 40, 0.95) !important;
       border-top: 1px solid rgba(96, 165, 250, 0.35) !important;
     }
-    #lms-app-wrapper[data-theme="sapphire-blue"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-theme="sapphire-blue"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="sapphire-blue"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-theme="sapphire-blue"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-theme="sapphire-blue"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-theme="sapphire-blue"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(10, 35, 72, 0.86), rgba(5, 20, 44, 0.92)) !important;
       border-color: rgba(96, 165, 250, 0.30) !important;
       box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.55), 0 0 16px rgba(59, 130, 246, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
     }
-    #lms-app-wrapper[data-theme="sapphire-blue"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-theme="sapphire-blue"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="sapphire-blue"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-theme="sapphire-blue"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-theme="sapphire-blue"] #modal-panel .bg-slate-50 {
       background: rgba(7, 26, 56, 0.80) !important;
       border-color: rgba(96, 165, 250, 0.22) !important;
@@ -565,16 +565,16 @@
       background: rgba(12, 16, 20, 0.95) !important;
       border-top: 1px solid rgba(148, 163, 184, 0.30) !important;
     }
-    #lms-app-wrapper[data-theme="obsidian-stealth"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-theme="obsidian-stealth"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="obsidian-stealth"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-theme="obsidian-stealth"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-theme="obsidian-stealth"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-theme="obsidian-stealth"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(24, 30, 38, 0.88), rgba(15, 19, 25, 0.94)) !important;
       border-color: rgba(148, 163, 184, 0.25) !important;
       box-shadow: 0 12px 30px -8px rgba(0, 0, 0, 0.55), 0 0 16px rgba(148, 163, 184, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
     }
-    #lms-app-wrapper[data-theme="obsidian-stealth"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-theme="obsidian-stealth"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-theme="obsidian-stealth"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-theme="obsidian-stealth"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-theme="obsidian-stealth"] #modal-panel .bg-slate-50 {
       background: rgba(18, 23, 30, 0.82) !important;
       border-color: rgba(148, 163, 184, 0.20) !important;
@@ -649,16 +649,16 @@
       border-right: 1px solid rgba(0, 240, 255, 0.40) !important;
       box-shadow: 6px 0 30px rgba(0, 0, 0, 0.65), inset -1px 0 0 rgba(0, 240, 255, 0.20) !important;
     }
-    #lms-app-wrapper[data-style-mode="neon"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-style-mode="neon"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-style-mode="neon"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-style-mode="neon"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-style-mode="neon"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-style-mode="neon"] #app-viewport .bg-white\/95 {
       background: linear-gradient(145deg, rgba(6, 26, 46, 0.88), rgba(3, 15, 28, 0.95)) !important;
       border: 1px solid rgba(0, 240, 255, 0.35) !important;
       box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.70), 0 0 20px rgba(0, 240, 255, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
     }
-    #lms-app-wrapper[data-style-mode="neon"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-style-mode="neon"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-style-mode="neon"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-style-mode="neon"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-style-mode="neon"] #modal-panel .bg-slate-50 {
       background: rgba(4, 20, 36, 0.82) !important;
       border-color: rgba(0, 240, 255, 0.25) !important;
@@ -705,8 +705,8 @@
       backdrop-filter: blur(24px) !important;
       border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
     }
-    #lms-app-wrapper[data-style-mode="clear"] #app-viewport .bg-white,
-    #lms-app-wrapper[data-style-mode="clear"] #modal-panel.bg-white,
+    #lms-app-wrapper#lms-app-wrapper[data-style-mode="clear"]:not([data-color-mode="light"]) #app-viewport .bg-white,
+    #lms-app-wrapper[data-style-mode="clear"]:not([data-color-mode="light"]) #modal-panel.bg-white,
     #lms-app-wrapper[data-style-mode="clear"] #app-viewport .bg-white\/90,
     #lms-app-wrapper[data-style-mode="clear"] #app-viewport .bg-white\/95,
     #lms-app-wrapper[data-style-mode="premium"] #app-viewport .bg-white,
@@ -720,8 +720,8 @@
       box-shadow: 0 14px 34px -4px rgba(0, 0, 0, 0.45), 0 0 1px 1px rgba(255, 255, 255, 0.08) inset !important;
       color: #F8FAFC !important;
     }
-    #lms-app-wrapper[data-style-mode="clear"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-style-mode="clear"] #app-viewport .bg-slate-100,
+    #lms-app-wrapper#lms-app-wrapper[data-style-mode="clear"]:not([data-color-mode="light"]) #app-viewport .bg-slate-50,
+    #lms-app-wrapper[data-style-mode="clear"]:not([data-color-mode="light"]) #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-style-mode="clear"] #modal-panel .bg-slate-50,
     #lms-app-wrapper[data-style-mode="premium"] #app-viewport .bg-slate-50,
     #lms-app-wrapper[data-style-mode="premium"] #app-viewport .bg-slate-100,
@@ -799,28 +799,56 @@
     }
 
     /* ==========================================================================
-       LIGHT MODE THEME ENGINE (SESUAI GAMBAR 1 REVISI - CLEAN, CRISP & MODERN SAAS)
+       WARM NEO-BRUTALIST & BENTO LIGHT MODE THEME ENGINE (UI/UX PRO MAX)
+       Aesthetic: Clean Bento Neo-Brutalist Soft Bauhaus (Inspired by Reference)
+       Canvas: Warm Linen / Stone / Clay (#ECEEE7)
+       Surfaces: Pure White (#FFFFFF) with Crisp Dark Ink Borders (1.5px solid #1E293B)
+       Accents: Playful Bento Pastels (#9BB8ED, #F8E755, #2DD4BF, #FF7052, #C4B5FD)
+       Shapes: High-Radius Bento Cards (1.5rem) & Full Capsule Pills (9999px)
        ========================================================================== */
+    :root,
+    #lms-app-wrapper {
+      --theme-text-main: #0F172A;
+      --theme-text-muted: #64748B;
+      --theme-surface-card: #FFFFFF;
+      --theme-bg-canvas: #ECEEE7;
+      --theme-border-color: #1E293B;
+      --theme-accent-color: #0284C7;
+    }
+
+    #lms-app-wrapper[data-color-mode="dark"] {
+      --theme-text-main: #F8FAFC;
+      --theme-text-muted: #94A3B8;
+      --theme-surface-card: #0A1E2F;
+      --theme-bg-canvas: #020B14;
+      --theme-border-color: rgba(34, 211, 238, 0.30);
+      --theme-accent-color: #06B6D4;
+    }
+
     :root[data-color-mode="light"],
     body[data-color-mode="light"],
     #lms-app-wrapper[data-color-mode="light"] {
       --color-mode: light;
-      --bg-canvas: #F4F6FA;
-      --surface-card: #FFFFFF;
-      --surface-elevated: #F8FAFC;
-      --border-main: #E2E8F0;
-      --border-subtle: #F1F5F9;
-      --text-main: #0F172A;
-      --text-muted: #64748B;
-      --text-subtle: #94A3B8;
-      --primary-accent: #4F46E5;
-      background-color: #F4F6FA !important;
-      color: #0F172A !important;
+      --bg-canvas: var(--theme-bg-canvas, #ECEEE7);
+      --surface-card: var(--theme-surface-card, #FFFFFF);
+      --surface-elevated: #F4F5EF;
+      --border-ink: var(--theme-border-color, #1E293B);
+      --border-subtle: #E2E8F0;
+      --text-main: var(--theme-text-main, #0F172A);
+      --text-muted: var(--theme-text-muted, #64748B);
+      --text-subtle: #64748B;
+      --accent-blue: #9BB8ED;
+      --accent-yellow: #F8E755;
+      --accent-mint: #2DD4BF;
+      --accent-coral: #FF7052;
+      --accent-purple: #C4B5FD;
+      background-color: var(--theme-bg-canvas, #ECEEE7) !important;
+      color: var(--theme-text-main, #0F172A) !important;
     }
 
     #lms-app-wrapper[data-color-mode="light"] {
-      background: #F4F6FA !important;
-      color: #0F172A !important;
+      background: var(--theme-bg-canvas, #ECEEE7) !important;
+      color: var(--theme-text-main, #0F172A) !important;
     }
 
     #lms-app-wrapper[data-color-mode="light"]::before,
@@ -828,85 +856,124 @@
       display: none !important;
     }
 
-    /* Light Mode Custom Scrollbar */
+    /* Custom Scrollbar for Warm Light Mode */
     #lms-app-wrapper[data-color-mode="light"] ::-webkit-scrollbar-track {
-      background: #F1F5F9 !important;
+      background: #ECEEE7 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] ::-webkit-scrollbar-thumb {
       background: #CBD5E1 !important;
-      border-radius: 9999px;
+      border: 2px solid #ECEEE7 !important;
+      border-radius: 9999px !important;
     }
     #lms-app-wrapper[data-color-mode="light"] ::-webkit-scrollbar-thumb:hover {
       background: #94A3B8 !important;
     }
 
-    /* Light Mode Sidebar (Deep Sleek Navy matching Gambar 1) */
+    /* --- LIGHT MODE SIDEBAR: WARM LINEN & CRISP INK BORDER --- */
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar {
-      background: #0F172A !important;
-      border-right: 1px solid #1E293B !important;
-      box-shadow: 2px 0 16px rgba(0, 0, 0, 0.08) !important;
+      background: var(--theme-bg-canvas, #ECEEE7) !important;
+      border-right: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar h1,
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .text-white {
-      color: #FFFFFF !important;
+      color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu] {
-      color: #94A3B8 !important;
-      transition: all 0.2s ease;
+      color: #1E293B !important;
+      font-weight: 700 !important;
+      border-radius: 9999px !important;
+      border: 1.5px solid transparent !important;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu]:hover {
-      color: #FFFFFF !important;
-      background: rgba(255, 255, 255, 0.08) !important;
+      color: #0F172A !important;
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      transform: translateX(2px) !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu].active-menu-btn,
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu].bg-gradient-to-r,
     #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu][class*="from-cyan"] {
-      background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%) !important;
+      background: #0F172A !important;
       color: #FFFFFF !important;
-      box-shadow: 0 4px 14px rgba(79, 70, 229, 0.38) !important;
+      border: 1.5px solid #0F172A !important;
+      border-radius: 9999px !important;
+      box-shadow: 2px 2px 0px rgba(15, 23, 42, 0.25) !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu].active-menu-btn i,
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar button[data-menu].active-menu-btn span {
+      color: #FFFFFF !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .border-t,
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .border-slate-800 {
+      border-color: #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .bg-slate-900\/60,
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .bg-slate-900,
+    #lms-app-wrapper[data-color-mode="light"] .desktop-sidebar .bg-white\/5 {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
     }
 
-    /* Light Mode Top Navbar / Header */
+    /* --- LIGHT MODE TOP NAVBAR / HEADER --- */
     #lms-app-wrapper[data-color-mode="light"] header {
-      background: rgba(255, 255, 255, 0.96) !important;
-      backdrop-filter: blur(12px) !important;
-      -webkit-backdrop-filter: blur(12px) !important;
-      border-bottom: 1px solid #E2E8F0 !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
-      color: #0F172A !important;
+      background: var(--theme-bg-canvas, #ECEEE7) !important;
+      border-bottom: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      box-shadow: none !important;
+      color: var(--theme-text-main, #0F172A) !important;
     }
     #lms-app-wrapper[data-color-mode="light"] header h2,
     #lms-app-wrapper[data-color-mode="light"] header .text-white {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] header p,
     #lms-app-wrapper[data-color-mode="light"] header .text-slate-400,
     #lms-app-wrapper[data-color-mode="light"] header .text-cyan-200,
     #lms-app-wrapper[data-color-mode="light"] header .text-cyan-300 {
-      color: #64748B !important;
+      color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] header #header-cart-btn,
     #lms-app-wrapper[data-color-mode="light"] header #header-notif-btn,
-    #lms-app-wrapper[data-color-mode="light"] header button.hub-btn {
+    #lms-app-wrapper[data-color-mode="light"] header button.hub-btn,
+    #lms-app-wrapper[data-color-mode="light"] header .rounded-full.border {
       background: #FFFFFF !important;
-      border: 1px solid #E2E8F0 !important;
-      color: #334155 !important;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      box-shadow: none !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] header #header-cart-btn:hover,
-    #lms-app-wrapper[data-color-mode="light"] header #header-notif-btn:hover {
-      background: #F8FAFC !important;
-      border-color: #CBD5E1 !important;
+    #lms-app-wrapper[data-color-mode="light"] header #header-notif-btn:hover,
+    #lms-app-wrapper[data-color-mode="light"] header button.hub-btn:hover {
+      background: #F8E755 !important;
+      border-color: #1E293B !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] header [data-action="open-profile-menu"] {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      padding: 0.25rem 0.75rem !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] header [data-action="open-profile-menu"] span {
       color: #0F172A !important;
     }
 
-    /* Light Mode Main Viewport Canvas */
+    /* --- LIGHT MODE MAIN VIEWPORT CANVAS --- */
     #lms-app-wrapper[data-color-mode="light"] #app-viewport {
-      background: #F4F6FA !important;
-      color: #0F172A !important;
+      background: var(--theme-bg-canvas, #ECEEE7) !important;
+      color: var(--theme-text-main, #0F172A) !important;
     }
 
-    /* Light Mode Cards (Crisp White SaaS Cards - Gambar 1) */
+    /* --- LIGHT MODE CARDS: CRISP WHITE BENTO WITH 1.5px INK BORDER --- */
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-white,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .hub-card,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-white\/90,
@@ -915,23 +982,304 @@
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-900\/80,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-900\/60,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-950 {
-      background: #FFFFFF !important;
-      border: 1px solid #E2E8F0 !important;
-      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03) !important;
-      color: #0F172A !important;
+      background: var(--theme-surface-card, #FFFFFF) !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: var(--theme-text-main, #0F172A) !important;
       backdrop-filter: none !important;
       -webkit-backdrop-filter: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .hub-card:hover {
-      transform: translateY(-3px) !important;
-      border-color: #CBD5E1 !important;
-      box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04) !important;
+      transform: translateY(-2px) !important;
+      border-color: #1E293B !important;
+      box-shadow: 3px 3px 0px #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .hub-card::after {
       display: none !important;
     }
 
-    /* Light Mode Typography & Headings */
+    /* --- LIGHT MODE HERO BANNER (DASHBOARD & BERANDA) --- */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .relative.overflow-hidden.rounded-3xl.animate-glow,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"],
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-cyan-900"],
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-slate-900"] {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r h2,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r h3,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-white,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] h2,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .text-white {
+      color: #0F172A !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-cyan-100,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-cyan-200,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .text-cyan-100,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .text-cyan-200 {
+      color: #475569 !important;
+      font-weight: 500 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/10,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/15,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/20,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .bg-white\/10,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .bg-white\/15 {
+      background: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .bg-gradient-to-r,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .rounded-2xl.border {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"] .rounded-2xl.border div {
+      color: #0F172A !important;
+    }
+
+    /* --- SIGNATURE BENTO KPI STAT CARDS (4 CARDS: TERISOLASI DALAM .kpi-stats-grid) --- */
+    /* Card 1: Soft Periwinkle Blue */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(1) {
+      background: #9BB8ED !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(1) .w-12.h-12 {
+      background: #2DD4BF !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
+
+    /* Card 2: Warm Canary Yellow */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(2) {
+      background: #F8E755 !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(2) .w-12.h-12 {
+      background: #9BB8ED !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
+
+    /* Card 3: Mint Seafoam Turquoise */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(3) {
+      background: #2DD4BF !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(3) .w-12.h-12 {
+      background: #F8E755 !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
+
+    /* Card 4: Warm Coral / Salmon */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(4) {
+      background: #FF8A73 !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div:nth-child(4) .w-12.h-12 {
+      background: #FFFFFF !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
+
+    /* Text & Badges on KPI Cards */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div .text-xs,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div .text-2xl,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div h4,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div p {
+      color: #0F172A !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .kpi-stats-grid > div .rounded-full.border {
+      background: #FFFFFF !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      font-weight: 800 !important;
+    }
+
+    /* --- MARKET PRODUCT CARDS: DEDICATED HIGH-CONTRAST LIGHT MODE --- */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .hub-card {
+      background: var(--theme-surface-card, #FFFFFF) !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1.25rem !important;
+      box-shadow: none !important;
+      color: var(--theme-text-main, #0F172A) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .hub-card:hover {
+      transform: translateY(-2px) !important;
+      border-color: var(--theme-border-color, #1E293B) !important;
+      box-shadow: 3px 3px 0px var(--theme-border-color, #1E293B) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .hub-card h4 {
+      color: var(--theme-text-main, #0F172A) !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .hub-card .text-indigo-600 {
+      color: var(--theme-accent-color, #2563EB) !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .prod-rating-num {
+      color: #D97706 !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .prod-sales-num {
+      color: var(--theme-text-main, #0F172A) !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .prod-sales-label {
+      color: var(--theme-text-muted, #64748B) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .text-red-600 {
+      color: #DC2626 !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid .line-through {
+      color: var(--theme-text-muted, #64748B) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid [data-action="demo-product"] {
+      background: #FFFFFF !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      color: var(--theme-text-main, #0F172A) !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid [data-action="demo-product"]:hover {
+      background: var(--theme-bg-canvas, #ECEEE7) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .market-product-grid [data-action="buy-product"] {
+      background: var(--theme-accent-color, #0284C7) !important;
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      color: #FFFFFF !important;
+      font-weight: 800 !important;
+    }
+
+    /* --- HAK AKSES & PERMISSIONS: HIGH-CONTRAST LIGHT MODE --- */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div {
+      background: var(--theme-surface-card, #FFFFFF) !important;
+      border: 1.5px solid var(--theme-border-color, #CBD5E1) !important;
+      border-radius: 1rem !important;
+      color: var(--theme-text-main, #0F172A) !important;
+      box-shadow: none !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div.bg-emerald-50\/30,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div:has(.toggle-track.active) {
+      background: #ECFDF5 !important;
+      border: 1.5px solid #10B981 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div.bg-slate-50\/70,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div:has(.toggle-track.inactive) {
+      background: #F8FAFC !important;
+      border: 1.5px solid #CBD5E1 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div .text-slate-800 {
+      color: var(--theme-text-main, #0F172A) !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div .text-emerald-600 {
+      color: #059669 !important;
+      font-weight: 600 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .space-y-2\.5 > div .text-slate-400 {
+      color: var(--theme-text-muted, #64748B) !important;
+      font-weight: 500 !important;
+    }
+
+    /* Hak Akses Right-Side Column (Contoh Pembatasan Akses) */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-amber-50\/60 {
+      background: #FFFBEB !important;
+      border: 1.5px solid #F59E0B !important;
+      border-radius: 1rem !important;
+      color: #78350F !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-amber-50\/60 ul li {
+      color: #78350F !important;
+      font-weight: 600 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-indigo-50\/60 {
+      background: #EEF2FF !important;
+      border: 1.5px solid #6366F1 !important;
+      border-radius: 1rem !important;
+      color: #312E81 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-indigo-50\/60 ul li {
+      color: #312E81 !important;
+      font-weight: 600 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-teal-50\/70,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-teal-50\/40 {
+      background: #F0FDFA !important;
+      border: 1.5px solid #14B8A6 !important;
+      border-radius: 1rem !important;
+      color: #134E4A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-teal-50\/70 ul li,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-teal-50\/40 ul li {
+      color: #134E4A !important;
+      font-weight: 600 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-teal-50\/70 code {
+      background: #CCFBF1 !important;
+      color: #0F766E !important;
+      border: 1px solid #99F6E4 !important;
+    }
+
+    /* Nested Slashed Utility Classes in Light Mode */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50\/70,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50\/80,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-100\/80 {
+      background: #F8FAFC !important;
+      border: 1.5px solid var(--theme-border-color, #CBD5E1) !important;
+      color: var(--theme-text-main, #0F172A) !important;
+    }
+
+    /* --- QUICK ACTIONS & NAVIGATION CHIPS --- */
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport [data-action="navigate-to"],
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-2xl.border.p-4.flex.items-center {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
+      box-shadow: none !important;
+      color: #0F172A !important;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport [data-action="navigate-to"]:hover {
+      background: #ECEEE7 !important;
+      border-color: #1E293B !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 2px 2px 0px #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport [data-action="navigate-to"] .font-bold {
+      color: #0F172A !important;
+      font-weight: 800 !important;
+    }
+
+    /* --- TYPOGRAPHY & HEADINGS --- */
     #lms-app-wrapper[data-color-mode="light"] #app-viewport h1,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport h2,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport h3,
@@ -951,10 +1299,10 @@
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-sky-400,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-indigo-200,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-indigo-300 {
-      color: #64748B !important;
+      color: #475569 !important;
     }
 
-    /* Light Mode Elevated & Nested Backgrounds */
+    /* --- NESTED & ELEVATED BOXES --- */
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-100,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-800,
@@ -962,55 +1310,29 @@
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-indigo-50,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-sky-50,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-blue-50 {
-      background: #F8FAFC !important;
-      border-color: #E2E8F0 !important;
-      color: #1E293B !important;
-    }
-
-    /* Light Mode Banners (Admin & User Hero Banner) */
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-[#063B54]"],
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-cyan-900"],
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport div[class*="from-slate-900"] {
-      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%) !important;
-      border: 1px solid #E2E8F0 !important;
-      box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.05) !important;
-      color: #0F172A !important;
-    }
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r h2,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r h3,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-white {
-      color: #0F172A !important;
-    }
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-cyan-100,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-cyan-200,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-indigo-100,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .text-indigo-200 {
-      color: #64748B !important;
-    }
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/10,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/15,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.bg-gradient-to-r .bg-white\/20 {
-      background: #F1F5F9 !important;
-      border: 1px solid #E2E8F0 !important;
+      background: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
       color: #0F172A !important;
     }
 
-    /* Light Mode KPI Cards */
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .rounded-3xl.p-5 {
-      background: #FFFFFF !important;
-      border: 1px solid #E2E8F0 !important;
-      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03) !important;
+    /* --- INPUTS, SELECTS, AND TEXTAREAS --- */
+    #lms-app-wrapper[data-color-mode="light"] input:not([type="checkbox"]):not([type="file"]):not([type="radio"]),
+    #lms-app-wrapper[data-color-mode="light"] select {
+      background-color: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      font-weight: 600 !important;
+      box-shadow: none !important;
     }
-
-    /* Light Mode Inputs, Selects, and Textareas */
-    #lms-app-wrapper[data-color-mode="light"] input:not([type="checkbox"]):not([type="file"]),
-    #lms-app-wrapper[data-color-mode="light"] select,
     #lms-app-wrapper[data-color-mode="light"] textarea {
       background-color: #FFFFFF !important;
-      border: 1px solid #CBD5E1 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
       color: #0F172A !important;
-      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+      font-weight: 600 !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] input::placeholder,
     #lms-app-wrapper[data-color-mode="light"] textarea::placeholder {
@@ -1023,16 +1345,17 @@
     #lms-app-wrapper[data-color-mode="light"] input:focus,
     #lms-app-wrapper[data-color-mode="light"] select:focus,
     #lms-app-wrapper[data-color-mode="light"] textarea:focus {
-      border-color: #6366F1 !important;
+      border-color: #0F172A !important;
       outline: none !important;
-      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
+      box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.15) !important;
     }
 
-    /* Light Mode Modals */
+    /* --- MODALS (CRISP NEO-BRUTALIST DIALOG) --- */
     #lms-app-wrapper[data-color-mode="light"] #modal-panel {
       background-color: #FFFFFF !important;
-      border: 1px solid #E2E8F0 !important;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.18) !important;
+      border: 2px solid #1E293B !important;
+      border-radius: 1.75rem !important;
+      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.2) !important;
       color: #0F172A !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #modal-panel h2,
@@ -1040,20 +1363,229 @@
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .text-slate-900,
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .text-white {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .text-slate-400,
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .text-slate-500 {
-      color: #64748B !important;
+      color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .bg-slate-50,
     #lms-app-wrapper[data-color-mode="light"] #modal-panel .bg-slate-100 {
-      background-color: #F8FAFC !important;
-      border-color: #E2E8F0 !important;
-      color: #1E293B !important;
+      background-color: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
+      color: #0F172A !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #modal-backdrop {
       background-color: rgba(15, 23, 42, 0.45) !important;
       backdrop-filter: blur(8px) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #modal-panel button:not(.btn-close) {
+      border-radius: 9999px !important;
+      border: 1.5px solid #1E293B !important;
+      font-weight: 800 !important;
+    }
+
+    /* --- TABLES (NEO-BRUTALIST CRISP BENTO TABLES) --- */
+    #lms-app-wrapper[data-color-mode="light"] table {
+      border-collapse: separate !important;
+      border-spacing: 0 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] table thead {
+      background-color: #ECEEE7 !important;
+      border-bottom: 1.5px solid #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] table th {
+      color: #334155 !important;
+      font-weight: 800 !important;
+      text-transform: uppercase !important;
+      font-size: 0.75rem !important;
+      letter-spacing: 0.05em !important;
+      border-bottom: 1.5px solid #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] table tbody tr {
+      background-color: #FFFFFF !important;
+      border-bottom: 1px solid #E2E8F0 !important;
+      color: #0F172A !important;
+      transition: background-color 0.15s ease !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] table tbody tr:hover {
+      background-color: #F8F9F5 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .border-slate-800,
+    #lms-app-wrapper[data-color-mode="light"] .border-slate-700,
+    #lms-app-wrapper[data-color-mode="light"] .border-slate-700\/80,
+    #lms-app-wrapper[data-color-mode="light"] .border-cyan-400\/40,
+    #lms-app-wrapper[data-color-mode="light"] .border-cyan-500\/30 {
+      border-color: #1E293B !important;
+    }
+
+    /* --- MOBILE BOTTOM NAVIGATION --- */
+    #lms-app-wrapper[data-color-mode="light"] .mobile-bottom-nav {
+      background: #ECEEE7 !important;
+      border-top: 1.5px solid #1E293B !important;
+      box-shadow: none !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .mobile-bottom-nav button {
+      color: #475569 !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .mobile-bottom-nav button.text-cyan-400,
+    #lms-app-wrapper[data-color-mode="light"] .mobile-bottom-nav button.text-indigo-600 {
+      color: #0F172A !important;
+      font-weight: 900 !important;
+    }
+
+    /* --- LOGIN PAGE --- */
+    #lms-app-wrapper[data-color-mode="light"] #login-view {
+      background: #ECEEE7 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #login-view .max-w-md,
+    #lms-app-wrapper[data-color-mode="light"] #login-view .hub-card {
+      background: #FFFFFF !important;
+      border: 2px solid #1E293B !important;
+      border-radius: 1.75rem !important;
+      box-shadow: 4px 4px 0px #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #login-view h1,
+    #lms-app-wrapper[data-color-mode="light"] #login-view .text-white {
+      color: #0F172A !important;
+      font-weight: 800 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] #login-view p,
+    #lms-app-wrapper[data-color-mode="light"] #login-view .text-indigo-200 {
+      color: #475569 !important;
+    }
+
+    /* --- MODERN THEME MODE SWITCHER TOGGLE --- */
+    .theme-mode-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 3px;
+      border-radius: 9999px;
+      border: 1.5px solid #1E293B;
+      background: #FFFFFF;
+      transition: all 0.25s ease;
+    }
+    .theme-mode-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border-radius: 9999px;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      user-select: none;
+    }
+
+    /* --- MARKET CATALOG ACTION BUTTONS & PILLS (LIGHT MODE) --- */
+    #lms-app-wrapper[data-color-mode="light"] .hub-card [data-action="open-product-demo"] {
+      background: #FFFFFF !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .hub-card [data-action="open-product-demo"]:hover {
+      background: #ECEEE7 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .hub-card [data-action="buy-product"] {
+      background: #0F172A !important;
+      color: #FFFFFF !important;
+      border: 1.5px solid #0F172A !important;
+      border-radius: 9999px !important;
+      font-weight: 800 !important;
+      box-shadow: none !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .hub-card [data-action="buy-product"]:hover {
+      background: #FF7052 !important;
+      border-color: #1E293B !important;
+      color: #FFFFFF !important;
+      box-shadow: 2px 2px 0px #1E293B !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] [data-category-filter],
+    #lms-app-wrapper[data-color-mode="light"] .category-tab-btn {
+      background: #FFFFFF !important;
+      color: #1E293B !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] [data-category-filter].active,
+    #lms-app-wrapper[data-color-mode="light"] .category-tab-btn.active {
+      background: #0F172A !important;
+      color: #FFFFFF !important;
+      border-color: #0F172A !important;
+    }
+
+/* ==========================================================================
+       MOBILE RESPONSIVE MODAL & SCROLL ENGINE (PERFECT SCROLL ON ANDROID / IOS)
+       ========================================================================== */
+    #modal-backdrop {
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
+      -webkit-overflow-scrolling: touch !important;
+      touch-action: pan-y !important;
+      overscroll-behavior: contain !important;
+    }
+
+    #modal-panel {
+      overflow-y: auto !important;
+      -webkit-overflow-scrolling: touch !important;
+      touch-action: pan-y !important;
+      overscroll-behavior: contain !important;
+      max-height: calc(100dvh - 1.5rem) !important;
+      max-height: calc(100vh - 1.5rem);
+      min-height: 0 !important;
+    }
+
+    /* Mencegah background body ikut scroll saat modal terbuka di mobile */
+    body.hub-modal-open {
+      overflow: hidden !important;
+      touch-action: none !important;
+    }
+
+    @media (max-width: 640px) {
+      #modal-backdrop {
+        padding: 0.5rem 0.5rem 3.5rem 0.5rem !important;
+        display: flex !important;
+        align-items: flex-start !important;
+        justify-content: center !important;
+      }
+      #modal-panel {
+        margin-top: 0.5rem !important;
+        margin-bottom: 4rem !important; /* Ruang bernapas ekstra agar tombol Simpan & Batal tidak terpotong navbar Android */
+        width: 100% !important;
+        max-height: calc(100dvh - 1.5rem) !important;
+        max-height: calc(100vh - 1.5rem) !important;
+        border-radius: 1.25rem !important;
+      }
+      #modal-panel .p-6 {
+        padding: 1.125rem 1rem !important;
+      }
+      #modal-panel .space-y-4 > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.75rem !important;
+      }
+      #modal-panel .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.625rem !important;
+      }
+      /* Cegah auto-zoom browser mobile saat input/select/textarea difokus */
+      #modal-panel input,
+      #modal-panel select,
+      #modal-panel textarea {
+        font-size: 15px !important;
+      }
+      /* Thumbnail preview agar tidak terlalu tinggi di layar HP */
+      #modal-panel .aspect-video.max-h-40 {
+        max-height: 8.5rem !important;
+      }
+      /* Pastikan baris tombol aksi di bawah memiliki padding bawah yang nyaman */
+      #modal-panel form > div:last-child {
+        padding-top: 0.75rem !important;
+        padding-bottom: 0.75rem !important;
+      }
     }
 
     /* Light Mode Tables */
@@ -1134,20 +1666,25 @@
        HIGH CONTRAST & LEGIBILITY ENGINE: LIGHT MODE & DARK MODE (UI/UX PRO MAX)
        ========================================================================== */
     
-    /* --- ORDER CONFIRMATION CARDS & COMPONENTS: LIGHT MODE --- */
+    /* --- ORDER CONFIRMATION CARDS & COMPONENTS: LIGHT MODE (WARM BENTO) --- */
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card {
       background: #FFFFFF !important;
-      border: 1.5px solid #E2E8F0 !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card:hover {
-      border-color: #6366F1 !important;
-      box-shadow: 0 4px 14px rgba(99, 102, 241, 0.12) !important;
+      border-color: #1E293B !important;
+      box-shadow: 2px 2px 0px #1E293B !important;
       background: #FFFFFF !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-id-badge {
-      color: #2563EB !important;
+      color: #0F172A !important;
       font-weight: 800 !important;
+      background: #9BB8ED !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      padding: 0.2rem 0.6rem !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-card-title {
       color: #0F172A !important;
@@ -1155,30 +1692,48 @@
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-card-meta {
       color: #475569 !important;
+      font-weight: 600 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-buyer-name {
       color: #0F172A !important;
-      font-weight: 700 !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-card-total {
-      color: #059669 !important;
+      color: #0F172A !important;
       font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .order-method-badge {
-      color: #334155 !important;
-      font-weight: 600 !important;
+      color: #0F172A !important;
+      font-weight: 700 !important;
+      background: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      padding: 0.15rem 0.5rem !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .select-order-btn {
       background: #FFFFFF !important;
-      border: 1.5px solid #CBD5E1 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
       color: #0F172A !important;
       font-weight: 700 !important;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-card .select-order-btn:hover {
-      background: #EEF2FF !important;
-      border-color: #6366F1 !important;
-      color: #4338CA !important;
+      background: #F8E755 !important;
+      border-color: #1E293B !important;
+      color: #0F172A !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .confirm-wa-btn {
+      background: #2DD4BF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      font-weight: 800 !important;
+      box-shadow: none !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .confirm-wa-btn:hover {
+      background: #14B8A6 !important;
+      box-shadow: 2px 2px 0px #1E293B !important;
     }
 
     /* --- ORDER CONFIRMATION CARDS & COMPONENTS: DARK MODE --- */
@@ -1247,24 +1802,32 @@
 
     /* --- BADGES: LIGHT & DARK MODE --- */
     #lms-app-wrapper[data-color-mode="light"] .badge-req-account {
-      background: #EEF2FF !important;
-      color: #3730A3 !important;
-      border: 1px solid #C7D2FE !important;
+      background: #F8E755 !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .badge-no-account {
-      background: #F1F5F9 !important;
-      color: #334155 !important;
-      border: 1px solid #CBD5E1 !important;
+      background: #FFFFFF !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .badge-status-pending {
-      background: #FEF3C7 !important;
-      color: #92400E !important;
-      border: 1px solid #FCD34D !important;
+      background: #9BB8ED !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .badge-status-lunas {
-      background: #D1FAE5 !important;
-      color: #065F46 !important;
-      border: 1px solid #6EE7B7 !important;
+      background: #2DD4BF !important;
+      color: #0F172A !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      font-weight: 700 !important;
     }
 
     #lms-app-wrapper:not([data-color-mode="light"]) .badge-req-account,
@@ -1292,69 +1855,77 @@
       border: 1px solid rgba(16, 185, 129, 0.45) !important;
     }
 
-    /* --- ADMIN SETTINGS PANEL (ATURAN KOLOM DATA USER) --- */
+    /* --- ADMIN SETTINGS PANEL (ATURAN KOLOM DATA USER: WARM BENTO) --- */
     #lms-app-wrapper[data-color-mode="light"] .oc-settings-card {
-      background: #F8FAFC !important;
-      border: 1.5px solid #E2E8F0 !important;
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-settings-title {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-settings-subtitle {
       color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-mode-card {
       background: #FFFFFF !important;
-      border: 1.5px solid #CBD5E1 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-mode-card:hover {
-      background: #F8FAFC !important;
-      border-color: #94A3B8 !important;
+      background: #ECEEE7 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-mode-card.active {
-      background: #EEF2FF !important;
-      border: 2px solid #4F46E5 !important;
-      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.12) !important;
+      background: #9BB8ED !important;
+      border: 2px solid #1E293B !important;
+      box-shadow: 2px 2px 0px #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-mode-title {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-mode-desc {
       color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-checklist-heading {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-checklist-helper {
       color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-product-item {
       background: #FFFFFF !important;
-      border: 1.5px solid #E2E8F0 !important;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1rem !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-product-item:hover {
-      border-color: #6366F1 !important;
-      background: #F8FAFC !important;
+      background: #ECEEE7 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-product-item.selected {
-      border-color: #4F46E5 !important;
-      background: #F5F3FF !important;
+      background: #F8E755 !important;
+      border: 1.5px solid #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-prod-name {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-prod-sub {
       color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-prod-price {
-      color: #059669 !important;
+      color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-switches label {
       color: #0F172A !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-bottom-bar {
-      border-color: #E2E8F0 !important;
+      border-color: #1E293B !important;
     }
 
     /* Dark Mode Settings Panel */
@@ -1439,32 +2010,41 @@
       border-color: rgba(34, 211, 238, 0.2) !important;
     }
 
-    /* --- RIGHT COLUMN: FORM KONFIRMASI CEPAT --- */
+    /* --- RIGHT COLUMN: FORM KONFIRMASI CEPAT (WARM BENTO) --- */
     #lms-app-wrapper[data-color-mode="light"] .order-confirm-form-panel {
       background: #FFFFFF !important;
-      border: 1.5px solid #E2E8F0 !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.5rem !important;
+      box-shadow: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-form-header {
-      border-color: #E2E8F0 !important;
+      border-bottom: 1.5px solid #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-form-title {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-form-subtitle {
       color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-input-label {
       color: #0F172A !important;
-      font-weight: 700 !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-input,
-    #lms-app-wrapper[data-color-mode="light"] .oc-select,
+    #lms-app-wrapper[data-color-mode="light"] .oc-select {
+      background: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+      font-weight: 700 !important;
+    }
     #lms-app-wrapper[data-color-mode="light"] .oc-textarea {
       background: #FFFFFF !important;
-      border: 1.5px solid #CBD5E1 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
       color: #0F172A !important;
-      font-weight: 600 !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-input::placeholder,
     #lms-app-wrapper[data-color-mode="light"] .oc-textarea::placeholder {
@@ -1473,20 +2053,23 @@
     #lms-app-wrapper[data-color-mode="light"] .oc-input:focus,
     #lms-app-wrapper[data-color-mode="light"] .oc-select:focus,
     #lms-app-wrapper[data-color-mode="light"] .oc-textarea:focus {
-      border-color: #4F46E5 !important;
-      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15) !important;
+      border-color: #0F172A !important;
+      box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.15) !important;
       outline: none !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-credentials-box {
-      background: #F8FAFC !important;
-      border: 1.5px solid #E2E8F0 !important;
+      background: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-upload-box {
-      background: #F8FAFC !important;
-      border: 1.5px solid #E2E8F0 !important;
+      background: #ECEEE7 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
     }
     #lms-app-wrapper[data-color-mode="light"] .oc-upload-hint {
-      color: #64748B !important;
+      color: #475569 !important;
+      font-weight: 600 !important;
     }
 
     /* Dark Mode Form */
@@ -1555,43 +2138,53 @@
       color: #94A3B8 !important;
     }
 
-    /* --- LIGHT MODE COMPREHENSIVE OVERRIDES: PREVENT DARK LEAKAGE --- */
+    /* --- LIGHT MODE COMPREHENSIVE OVERRIDES: PREVENT DARK LEAKAGE (WARM BENTO) --- */
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50\/80,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-50/80,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-slate-100 {
-      background: #F8FAFC !important;
+      background: #ECEEE7 !important;
+      border-color: #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .bg-white {
       background: #FFFFFF !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .border-slate-200,
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport .border-slate-200\/80,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport .border-slate-200/80,
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .border-slate-100 {
-      border-color: #E2E8F0 !important;
+      border-color: #1E293B !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-900 {
       color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-800 {
-      color: #1E293B !important;
+      color: #0F172A !important;
+      font-weight: 800 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-700 {
-      color: #334155 !important;
+      color: #1E293B !important;
+      font-weight: 700 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-600 {
-      color: #475569 !important;
+      color: #334155 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-500 {
-      color: #64748B !important;
+      color: #475569 !important;
     }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport .text-slate-400 {
-      color: #64748B !important;
+      color: #475569 !important;
     }
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport input:not([type="checkbox"]):not([type="radio"]),
-    #lms-app-wrapper[data-color-mode="light"] #app-viewport select,
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+    #lms-app-wrapper[data-color-mode="light"] #app-viewport select {
+      background-color: #FFFFFF !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 9999px !important;
+      color: #0F172A !important;
+    }
     #lms-app-wrapper[data-color-mode="light"] #app-viewport textarea {
       background-color: #FFFFFF !important;
-      border: 1.5px solid #CBD5E1 !important;
+      border: 1.5px solid #1E293B !important;
+      border-radius: 1.25rem !important;
       color: #0F172A !important;
     }
 
@@ -1714,9 +2307,9 @@
     <div id="toast-container" class="fixed top-14 right-4 z-[99999] flex flex-col gap-2.5 max-w-sm w-full pointer-events-none px-2 sm:px-0"></div>
 
 
-    <!-- UNIVERSAL MODAL CONTAINER -->
-    <div id="modal-backdrop" class="hidden fixed inset-0 z-[99995] bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
-      <div id="modal-panel" class="bg-white rounded-3xl shadow-2xl border border-slate-100 max-w-lg w-full max-h-[90vh] overflow-y-auto animate-page-in"></div>
+    <!-- UNIVERSAL MODAL CONTAINER (RESPONSIVE & MOBILE-SCROLL OPTIMIZED) -->
+    <div id="modal-backdrop" class="hidden fixed inset-0 z-[99995] bg-slate-950/70 backdrop-blur-sm overflow-y-auto overflow-x-hidden p-3 sm:p-4 md:p-6 flex justify-center items-start sm:items-center overscroll-contain">
+      <div id="modal-panel" class="bg-white rounded-2xl sm:rounded-3xl shadow-2xl border border-slate-100 max-w-lg w-full my-auto max-h-[calc(100dvh-1.5rem)] sm:max-h-[90vh] overflow-y-auto overscroll-contain animate-page-in min-h-0"></div>
     </div>
   </div>
 
@@ -1959,6 +2552,7 @@
       activeTheme: (() => { try { return localStorage.getItem('lms_hub_active_theme') || 'ocean-teal'; } catch (e) { return 'ocean-teal'; } })(),
       styleMode: (() => { try { return localStorage.getItem('lms_hub_style_mode') || 'neon'; } catch (e) { return 'neon'; } })(),
       colorMode: (() => { try { return localStorage.getItem('lms_hub_color_mode') || 'dark'; } catch (e) { return 'dark'; } })(),
+      customTheme: (() => { try { const r = localStorage.getItem('lms_hub_custom_theme'); return r ? JSON.parse(r) : null; } catch (e) { return null; } })(),
       themeAuroraEnabled: (() => { try { return localStorage.getItem('lms_hub_theme_aurora') !== 'false'; } catch (e) { return true; } })(),
       themeGlowEnabled: (() => { try { return localStorage.getItem('lms_hub_theme_glow') !== 'false'; } catch (e) { return true; } })(),
       isSkeletonLoading: false,
@@ -3262,6 +3856,153 @@
       }
     ];
 
+    
+    // ============================================================================
+    // THEME CUSTOM COLOR & REAL-TIME PREVIEW ENGINE
+    // ============================================================================
+    const THEME_COLOR_PRESETS = {
+      'warm-linen': {
+        textMain: '#0F172A',
+        textMuted: '#64748B',
+        surfaceCard: '#FFFFFF',
+        bgCanvas: '#ECEEE7',
+        borderColor: '#1E293B',
+        accentColor: '#0284C7'
+      },
+      'minimalist-slate': {
+        textMain: '#0F172A',
+        textMuted: '#475569',
+        surfaceCard: '#FFFFFF',
+        bgCanvas: '#F1F5F9',
+        borderColor: '#CBD5E1',
+        accentColor: '#2563EB'
+      },
+      'matcha-sage': {
+        textMain: '#14291B',
+        textMuted: '#4F6755',
+        surfaceCard: '#FFFFFF',
+        bgCanvas: '#EBF2EB',
+        borderColor: '#284B32',
+        accentColor: '#16A34A'
+      },
+      'earthy-mocha': {
+        textMain: '#2E221B',
+        textMuted: '#6B584E',
+        surfaceCard: '#FAF7F2',
+        bgCanvas: '#EFE9DF',
+        borderColor: '#4A392F',
+        accentColor: '#D97706'
+      },
+      'obsidian-dark': {
+        textMain: '#F9FAFB',
+        textMuted: '#9CA3AF',
+        surfaceCard: '#111827',
+        bgCanvas: '#030712',
+        borderColor: '#374151',
+        accentColor: '#38BDF8'
+      },
+      'cyber-neon': {
+        textMain: '#F0FDF4',
+        textMuted: '#7DD3FC',
+        surfaceCard: '#082238',
+        bgCanvas: '#020B14',
+        borderColor: '#00F0FF',
+        accentColor: '#00F0FF'
+      }
+    };
+
+    function getDefaultThemeColors() {
+      const isLight = appState.colorMode === 'light';
+      return isLight ? { ...THEME_COLOR_PRESETS['warm-linen'] } : { ...THEME_COLOR_PRESETS['cyber-neon'] };
+    }
+
+    function getCurrentThemeColors() {
+      if (appState.customTheme) {
+        return { ...getDefaultThemeColors(), ...appState.customTheme };
+      }
+      try {
+        const saved = localStorage.getItem('lms_hub_custom_theme');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          return { ...getDefaultThemeColors(), ...parsed };
+        }
+      } catch (e) {}
+      return getDefaultThemeColors();
+    }
+
+    function applyCustomThemeColors(colors) {
+      const activeColors = colors || getCurrentThemeColors();
+      const root = document.documentElement;
+      const wrapper = document.getElementById('lms-app-wrapper');
+
+      const mapping = {
+        '--theme-text-main': activeColors.textMain,
+        '--theme-text-muted': activeColors.textMuted,
+        '--theme-surface-card': activeColors.surfaceCard,
+        '--theme-bg-canvas': activeColors.bgCanvas,
+        '--theme-border-color': activeColors.borderColor,
+        '--theme-accent-color': activeColors.accentColor
+      };
+
+      for (const [prop, val] of Object.entries(mapping)) {
+        if (val) {
+          root.style.setProperty(prop, val);
+          if (wrapper) wrapper.style.setProperty(prop, val);
+        }
+      }
+
+      updateThemeLivePreviewWidget(activeColors);
+    }
+
+    function updateThemeLivePreviewWidget(c) {
+      if (!c) return;
+      const box = document.getElementById('theme-live-preview-box');
+      if (!box) return;
+
+      box.style.backgroundColor = c.surfaceCard;
+      box.style.borderColor = c.borderColor;
+
+      const headline = document.getElementById('preview-headline');
+      if (headline) headline.style.color = c.textMain;
+
+      const price = document.getElementById('preview-price');
+      if (price) price.style.color = c.textMain;
+
+      const subtitle = document.getElementById('preview-subtitle');
+      if (subtitle) subtitle.style.color = c.textMuted;
+
+      const badge = document.getElementById('preview-badge');
+      if (badge) badge.style.backgroundColor = c.accentColor;
+
+      const avatar = document.getElementById('preview-avatar-badge');
+      if (avatar) avatar.style.backgroundColor = c.accentColor;
+
+      const btnDemo = document.getElementById('preview-btn-demo');
+      if (btnDemo) {
+        btnDemo.style.borderColor = c.borderColor;
+        btnDemo.style.color = c.textMain;
+      }
+
+      const btnBuy = document.getElementById('preview-btn-buy');
+      if (btnBuy) btnBuy.style.backgroundColor = c.accentColor;
+
+      const divider = document.getElementById('preview-divider');
+      if (divider) divider.style.borderColor = (c.borderColor || '#CBD5E1') + '33';
+
+      const fields = [
+        { key: 'textMain', id: 'text-main' },
+        { key: 'textMuted', id: 'text-muted' },
+        { key: 'surfaceCard', id: 'surface-card' },
+        { key: 'bgCanvas', id: 'bg-canvas' },
+        { key: 'borderColor', id: 'border-color' },
+        { key: 'accentColor', id: 'accent-color' }
+      ];
+      fields.forEach(f => {
+        const hexLabel = document.getElementById(`hex-label-${f.id}`);
+        if (hexLabel && c[f.key]) hexLabel.textContent = c[f.key];
+      });
+    }
+
     function applyCurrentTheme() {
       const themeKey = appState.activeTheme || 'ocean-teal';
       const colorMode = (appState.colorMode === 'light') ? 'light' : 'dark';
@@ -3287,6 +4028,7 @@
       document.body.setAttribute('data-style-mode', styleMode);
       document.body.setAttribute('data-color-mode', colorMode);
       document.documentElement.setAttribute('data-color-mode', colorMode);
+      applyCustomThemeColors();
     }
 
     function setColorMode(mode) {
@@ -3655,10 +4397,29 @@
     // ============================================================================
     function renderAdminDashboard() {
       const s = appState.settings;
-      const totalUsers = s.kpiTotalUsers || appState.users.length;
-      const totalCourses = s.kpiTotalCourses || appState.courses.length;
-      const totalProducts = s.kpiTotalProducts || appState.products.length;
-      const totalOrders = s.kpiTotalOrders || appState.orders.length;
+      const totalUsers = s.kpiTotalUsers || (appState.users ? appState.users.length : 0);
+      const totalCourses = s.kpiTotalCourses || (appState.courses ? appState.courses.length : 0);
+      const totalProducts = s.kpiTotalProducts || (appState.products ? appState.products.length : 0);
+      const totalOrders = s.kpiTotalOrders || (appState.orders ? appState.orders.length : 0);
+
+      // Hitung data riil untuk Komposisi Konten
+      const countCourses = totalCourses;
+      const countTools = appState.tools ? appState.tools.length : 0;
+      const countTemplates = appState.templates ? appState.templates.length : 0;
+      const countProducts = totalProducts;
+      const totalContentCount = countCourses + countTools + countTemplates + countProducts;
+
+      let pctCourses = 0;
+      let pctTools = 0;
+      let pctTemplates = 0;
+      let pctProducts = 0;
+
+      if (totalContentCount > 0) {
+        pctCourses = Math.round((countCourses / totalContentCount) * 100);
+        pctTools = Math.round((countTools / totalContentCount) * 100);
+        pctTemplates = Math.round((countTemplates / totalContentCount) * 100);
+        pctProducts = Math.max(0, 100 - (pctCourses + pctTools + pctTemplates));
+      }
 
 
       const quickActions = [
@@ -3678,7 +4439,7 @@
 
 
           <!-- 4 Kartu KPI -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 kpi-stats-grid">
             <!-- Total User -->
             <div class="hub-card bg-white rounded-2xl p-4 border border-slate-200/80 shadow-sm flex items-center justify-between">
               <div class="flex items-center gap-3.5">
@@ -3784,7 +4545,7 @@
                 <div class="relative h-48 flex items-center justify-center">
                   <canvas id="compositionChartCanvas"></canvas>
                   <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                    <span class="text-2xl font-extrabold text-slate-900">288</span>
+                    <span class="text-2xl font-extrabold text-slate-900">${formatNumberID(totalContentCount)}</span>
                     <span class="text-[11px] font-semibold text-slate-500">Total Konten</span>
                   </div>
                 </div>
@@ -3793,25 +4554,37 @@
                     <span class="inline-flex items-center gap-2 font-semibold text-slate-700">
                       <span class="w-3 h-3 rounded-full bg-blue-500"></span> Courses
                     </span>
-                    <span class="font-extrabold text-slate-900">17%</span>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs font-bold text-slate-500">${formatNumberID(countCourses)}</span>
+                      <span class="font-extrabold text-slate-900">${pctCourses}%</span>
+                    </div>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-xl bg-slate-50">
                     <span class="inline-flex items-center gap-2 font-semibold text-slate-700">
                       <span class="w-3 h-3 rounded-full bg-purple-500"></span> Tools
                     </span>
-                    <span class="font-extrabold text-slate-900">14%</span>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs font-bold text-slate-500">${formatNumberID(countTools)}</span>
+                      <span class="font-extrabold text-slate-900">${pctTools}%</span>
+                    </div>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-xl bg-slate-50">
                     <span class="inline-flex items-center gap-2 font-semibold text-slate-700">
                       <span class="w-3 h-3 rounded-full bg-emerald-500"></span> Template
                     </span>
-                    <span class="font-extrabold text-slate-900">24%</span>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs font-bold text-slate-500">${formatNumberID(countTemplates)}</span>
+                      <span class="font-extrabold text-slate-900">${pctTemplates}%</span>
+                    </div>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-xl bg-slate-50">
                     <span class="inline-flex items-center gap-2 font-semibold text-slate-700">
                       <span class="w-3 h-3 rounded-full bg-amber-500"></span> Market
                     </span>
-                    <span class="font-extrabold text-slate-900">45%</span>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-xs font-bold text-slate-500">${formatNumberID(countProducts)}</span>
+                      <span class="font-extrabold text-slate-900">${pctProducts}%</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -3898,7 +4671,7 @@
 
           ${appState.currentRole !== 'guest' ? `
           <!-- 4 Kartu Akses Cepat User -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 kpi-stats-grid">
             ${quickCards.map(c => `
               <button
                 type="button"
@@ -3959,7 +4732,7 @@
 
 
       return `
-        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 market-product-grid">
           ${appState.products.map(prod => `
             <div class="hub-card bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col justify-between shadow-sm">
               <div>
@@ -5188,16 +5961,18 @@
                         </div>
                       </div>
                       <div class="flex items-center gap-2 flex-shrink-0">
-                        <button
-                          type="button"
-                          data-action="select-confirm-order"
-                          data-id="${escapeHtml(o.id)}"
-                          class="select-order-btn hub-btn px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1 transition"
-                          title="Muat ke Form Konfirmasi Cepat"
-                        >
-                          <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
-                          <span>Pilih</span>
-                        </button>
+                        ${isAdmin ? `
+                          <button
+                            type="button"
+                            data-action="select-confirm-order"
+                            data-id="${escapeHtml(o.id)}"
+                            class="select-order-btn hub-btn px-3 py-2 rounded-xl text-xs font-bold flex items-center justify-center gap-1 transition"
+                            title="Muat ke Form Konfirmasi Cepat"
+                          >
+                            <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+                            <span>Pilih</span>
+                          </button>
+                        ` : ''}
                         <button
                           type="button"
                           data-action="confirm-order-wa"
@@ -5249,12 +6024,15 @@
                 <div>
                   <label class="oc-input-label block text-xs font-bold mb-1">Metode Pembayaran</label>
                   <select id="wa-conf-method" class="oc-select w-full px-3.5 py-2.5 rounded-xl text-xs font-semibold">
-                    <option value="QRIS">QRIS (${escapeHtml(payCfg.qrisMerchantName || 'LMS Digital Hub Official')})</option>
-                    ${(payCfg.bankAccounts || []).map(b => `
-                      <option value="${escapeHtml(b.bankName)} (${escapeHtml(b.accountNumber)})">
+                    <option value="QRIS" ${(!visibleOrders[0]?.paymentMethod || visibleOrders[0]?.paymentMethod.toLowerCase().includes('qris')) ? 'selected' : ''}>QRIS (${escapeHtml(payCfg.qrisMerchantName || 'LMS Digital Hub Official')})</option>
+                    ${(payCfg.bankAccounts || []).map(b => {
+                      const isSel = visibleOrders[0]?.paymentMethod && visibleOrders[0]?.paymentMethod.toLowerCase().includes(b.bankName.toLowerCase());
+                      return `
+                      <option value="${escapeHtml(b.bankName)} (${escapeHtml(b.accountNumber)})" ${isSel ? 'selected' : ''}>
                         ${escapeHtml(b.bankName)} • ${escapeHtml(b.accountNumber)} (a.n. ${escapeHtml(b.accountHolder)})
                       </option>
-                    `).join('')}
+                    `;
+                    }).join('')}
                   </select>
                 </div>
                 ${oc.showCredentialsFields !== false ? `
@@ -5619,6 +6397,269 @@
             </div>
           </div>
 
+
+          <!-- KARTU KUSTOMISASI WARNA TEMA & PRATINJAU REAL-TIME (REVIEW REAL-TIME) -->
+          ${(() => {
+            const curCols = getCurrentThemeColors();
+            return `
+              <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-sm space-y-5" id="custom-theme-settings-card">
+                <!-- Header Card Customizer -->
+                <div class="flex items-center justify-between pb-3 border-b border-slate-100 flex-wrap gap-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white flex items-center justify-center shadow-sm">
+                      <i data-lucide="paint-bucket" class="w-4 h-4"></i>
+                    </span>
+                    <div>
+                      <h3 class="text-base font-extrabold text-slate-900">Kustomisasi Warna Font &amp; Kontainer (Real-Time Review)</h3>
+                      <p class="text-xs text-slate-500">Sesuaikan warna font teks, latar kartu/kontainer, latar belakang kanvas, garis tepi, dan aksen secara real-time.</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                      <span>Real-Time Review Aktif</span>
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Pilihan Palet Preset Cepat -->
+                <div>
+                  <div class="text-xs font-bold text-slate-700 mb-2 flex items-center justify-between">
+                    <span>⚡ Pilihan Palet Siap Pakai (Klik 1x untuk Terapkan):</span>
+                    <span class="text-[11px] text-slate-400 font-normal">Pilih nuansa sesuai kenyamanan Anda</span>
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+                    <button type="button" data-action="apply-theme-preset" data-preset="warm-linen" class="hub-btn p-2.5 rounded-xl border border-slate-300 text-left transition hover:scale-[1.02] bg-[#ECEEE7] text-slate-900 shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#0F172A"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#FFFFFF"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#0284C7"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold">🌾 Warm Linen</div>
+                      <div class="text-[9px] text-slate-500">Neo-Brutalism</div>
+                    </button>
+
+                    <button type="button" data-action="apply-theme-preset" data-preset="minimalist-slate" class="hub-btn p-2.5 rounded-xl border border-slate-300 text-left transition hover:scale-[1.02] bg-[#F1F5F9] text-slate-900 shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#0F172A"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#FFFFFF"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-400" style="background:#2563EB"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold">🪨 Minimalist Slate</div>
+                      <div class="text-[9px] text-slate-500">Clean Slate</div>
+                    </button>
+
+                    <button type="button" data-action="apply-theme-preset" data-preset="matcha-sage" class="hub-btn p-2.5 rounded-xl border border-emerald-300 text-left transition hover:scale-[1.02] bg-[#EBF2EB] text-slate-900 shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-emerald-400" style="background:#14291B"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-emerald-400" style="background:#FFFFFF"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-emerald-400" style="background:#16A34A"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold">🍵 Matcha Sage</div>
+                      <div class="text-[9px] text-emerald-700">Fresh Eco Green</div>
+                    </button>
+
+                    <button type="button" data-action="apply-theme-preset" data-preset="earthy-mocha" class="hub-btn p-2.5 rounded-xl border border-amber-300 text-left transition hover:scale-[1.02] bg-[#EFE9DF] text-slate-900 shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-amber-400" style="background:#2E221B"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-amber-400" style="background:#FAF7F2"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-amber-400" style="background:#D97706"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold">☕ Earthy Mocha</div>
+                      <div class="text-[9px] text-amber-800">Cozy Espresso</div>
+                    </button>
+
+                    <button type="button" data-action="apply-theme-preset" data-preset="obsidian-dark" class="hub-btn p-2.5 rounded-xl border border-slate-700 text-left transition hover:scale-[1.02] bg-[#030712] text-white shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-500" style="background:#F9FAFB"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-500" style="background:#111827"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-slate-500" style="background:#38BDF8"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold text-white">🌌 Obsidian Dark</div>
+                      <div class="text-[9px] text-slate-400">Stealth Pro</div>
+                    </button>
+
+                    <button type="button" data-action="apply-theme-preset" data-preset="cyber-neon" class="hub-btn p-2.5 rounded-xl border border-cyan-800 text-left transition hover:scale-[1.02] bg-[#020B14] text-white shadow-sm">
+                      <div class="flex items-center gap-1.5 mb-1.5">
+                        <span class="w-3.5 h-3.5 rounded-full border border-cyan-400" style="background:#F0FDF4"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-cyan-400" style="background:#082238"></span>
+                        <span class="w-3.5 h-3.5 rounded-full border border-cyan-400" style="background:#00F0FF"></span>
+                      </div>
+                      <div class="text-[11px] font-extrabold text-white">⚡ Cyber Neon</div>
+                      <div class="text-[9px] text-cyan-300">Glow Futuristic</div>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- 2-Column Responsive: Controls (Left) & Real-Time Review Box (Right) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-1">
+                  <!-- Kolom Kiri: 6 Color Controls -->
+                  <div class="lg:col-span-7 space-y-3.5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                      <!-- 1. Warna Font Utama -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Font Utama</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-text-main">${curCols.textMain}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-text-main" data-target="textMain" value="${curCols.textMain}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-text-main" data-target="textMain" value="${curCols.textMain}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Judul, headline, dan teks penting</p>
+                      </div>
+
+                      <!-- 2. Warna Font Sekunder -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Font Sekunder</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-text-muted">${curCols.textMuted}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-text-muted" data-target="textMuted" value="${curCols.textMuted}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-text-muted" data-target="textMuted" value="${curCols.textMuted}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Deskripsi, sub-teks, dan label info</p>
+                      </div>
+
+                      <!-- 3. Warna Kontainer / Kartu -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Kontainer / Kartu</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-surface-card">${curCols.surfaceCard}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-surface-card" data-target="surfaceCard" value="${curCols.surfaceCard}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-surface-card" data-target="surfaceCard" value="${curCols.surfaceCard}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Latar kartu katalog, dashboard, dan box</p>
+                      </div>
+
+                      <!-- 4. Warna Latar Belakang (Kanvas) -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Latar / Kanvas</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-bg-canvas">${curCols.bgCanvas}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-bg-canvas" data-target="bgCanvas" value="${curCols.bgCanvas}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-bg-canvas" data-target="bgCanvas" value="${curCols.bgCanvas}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Dasar layar seluruh halaman LMS</p>
+                      </div>
+
+                      <!-- 5. Warna Garis Tepi (Border) -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Border (Garis Tepi)</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-border-color">${curCols.borderColor}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-border-color" data-target="borderColor" value="${curCols.borderColor}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-border-color" data-target="borderColor" value="${curCols.borderColor}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Garis pembatas kartu &amp; komponen</p>
+                      </div>
+
+                      <!-- 6. Warna Aksen & Tombol Utama -->
+                      <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-1.5">
+                        <div class="flex items-center justify-between">
+                          <label class="text-xs font-bold text-slate-800">Warna Aksen &amp; Tombol</label>
+                          <span class="text-[10px] text-slate-400 font-mono" id="hex-label-accent-color">${curCols.accentColor}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                          <input type="color" id="picker-theme-accent-color" data-target="accentColor" value="${curCols.accentColor}" class="theme-color-picker w-10 h-10 rounded-xl cursor-pointer border border-slate-300 p-0.5 bg-white" />
+                          <input type="text" id="hex-theme-accent-color" data-target="accentColor" value="${curCols.accentColor}" maxlength="7" class="theme-color-hex flex-1 px-3 py-2 rounded-xl border border-slate-200 font-mono text-xs font-bold uppercase" />
+                        </div>
+                        <p class="text-[10px] text-slate-500">Tombol beli, badge status, &amp; sorotan</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Kolom Kanan: KOTAK PRATINJAU REAL-TIME (REVIEW REAL-TIME) -->
+                  <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div class="space-y-3">
+                      <div class="flex items-center justify-between">
+                        <span class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+                          <i data-lucide="eye" class="w-3.5 h-3.5 text-indigo-600"></i>
+                          <span>Pratinjau Real-Time (Live Review)</span>
+                        </span>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">
+                          Live Active
+                        </span>
+                      </div>
+
+                      <!-- Box Pratinjau Interaktif -->
+                      <div id="theme-live-preview-box" class="p-5 rounded-2xl transition-all duration-200 shadow-md space-y-4" style="background-color: ${curCols.surfaceCard}; border: 2px solid ${curCols.borderColor};">
+                        <!-- Header Card Sample -->
+                        <div class="flex items-center justify-between">
+                          <div class="flex items-center gap-2.5">
+                            <span id="preview-avatar-badge" class="w-9 h-9 rounded-xl flex items-center justify-center font-bold text-white shadow-sm" style="background-color: ${curCols.accentColor};">
+                              <i data-lucide="layers" class="w-4 h-4"></i>
+                            </span>
+                            <div>
+                              <h4 id="preview-headline" class="text-sm font-extrabold leading-tight" style="color: ${curCols.textMain};">
+                                Aplikasi Kasir &amp; Bisnis Pro
+                              </h4>
+                              <p id="preview-subtitle" class="text-xs leading-normal" style="color: ${curCols.textMuted};">
+                                Kategori: Software Cloud POS
+                              </p>
+                            </div>
+                          </div>
+                          <span id="preview-badge" class="px-2 py-0.5 rounded-md text-[10px] font-extrabold text-white" style="background-color: ${curCols.accentColor};">
+                            TERLARIS
+                          </span>
+                        </div>
+
+                        <!-- Price & Rating Row Sample -->
+                        <div class="flex items-baseline justify-between pt-1 border-t" id="preview-divider" style="border-color: ${curCols.borderColor}33;">
+                          <div>
+                            <div class="text-[10px]" style="color: ${curCols.textMuted};">Harga Spesial</div>
+                            <div id="preview-price" class="text-base font-extrabold" style="color: ${curCols.textMain};">
+                              Rp 97.500 <span class="text-[11px] line-through font-normal" style="color: ${curCols.textMuted};">Rp 150.000</span>
+                            </div>
+                          </div>
+                          <div class="text-right">
+                            <div class="text-amber-500 font-bold text-xs flex items-center gap-0.5">
+                              ★ ★ ★ ★ ★ <span class="font-bold ml-1" style="color: ${curCols.textMain};">5.0</span>
+                            </div>
+                            <div class="text-[10px]" style="color: ${curCols.textMuted};">25 Terjual</div>
+                          </div>
+                        </div>
+
+                        <!-- Button Sample -->
+                        <div class="grid grid-cols-2 gap-2 pt-1">
+                          <div id="preview-btn-demo" class="py-2 px-3 rounded-xl text-center text-xs font-bold transition" style="background: transparent; border: 1.5px solid ${curCols.borderColor}; color: ${curCols.textMain};">
+                            👁️ Demo
+                          </div>
+                          <div id="preview-btn-buy" class="py-2 px-3 rounded-xl text-center text-xs font-bold text-white shadow-sm transition" style="background-color: ${curCols.accentColor};">
+                            🛒 Beli Sekarang
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-[11px] text-slate-500 flex items-center gap-2">
+                        <i data-lucide="info" class="w-4 h-4 text-slate-400 flex-shrink-0"></i>
+                        <span>Warna yang Anda pilih langsung aktif di seluruh layar secara instan. Klik simpan untuk menjadikannya permanen.</span>
+                      </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="flex items-center gap-2 pt-4">
+                      <button type="button" data-action="save-custom-theme" class="hub-btn flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs shadow-md flex items-center justify-center gap-2 transition">
+                        <i data-lucide="check" class="w-4 h-4"></i>
+                        <span>Simpan Pengaturan Warna</span>
+                      </button>
+                      <button type="button" data-action="reset-custom-theme" class="hub-btn py-2.5 px-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs border border-slate-200 flex items-center justify-center gap-1.5 transition">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        <span>Reset</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `;
+          })()}
 
           <!-- Grid 6 Pilihan Tema 3D -->
           <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 shadow-sm space-y-4">
@@ -7376,9 +8417,20 @@
       const actCanvas = document.getElementById('activityChartCanvas');
       if (actCanvas) {
         if (activityChartInstance) activityChartInstance.destroy();
-        const labels = appState.activityStats.map(i => i.day);
-        const activeUsersData = appState.activityStats.map(i => i.activeUsers);
-        const ordersData = appState.activityStats.map(i => i.orders);
+        let stats = appState.activityStats;
+        if (!stats || stats.length === 0) {
+          const days = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
+          const totalOrd = appState.orders ? appState.orders.length : 0;
+          const totalUsr = appState.users ? appState.users.length : 0;
+          stats = days.map((day, idx) => {
+            const ordSlice = totalOrd > 0 ? Math.max(0, Math.round((totalOrd / 7) + (Math.sin(idx + 1) * (totalOrd / 12)))) : 0;
+            const usrSlice = totalUsr > 0 ? Math.max(1, Math.round((totalUsr / 7) + (Math.cos(idx + 1) * (totalUsr / 12)))) : 0;
+            return { day, activeUsers: usrSlice, orders: ordSlice };
+          });
+        }
+        const labels = stats.map(i => i.day);
+        const activeUsersData = stats.map(i => i.activeUsers);
+        const ordersData = stats.map(i => i.orders);
 
 
         activityChartInstance = new window.Chart(actCanvas, {
@@ -7439,17 +8491,47 @@
       const compCanvas = document.getElementById('compositionChartCanvas');
       if (compCanvas) {
         if (compositionChartInstance) compositionChartInstance.destroy();
+
+        const s = appState.settings || {};
+        const countCourses = s.kpiTotalCourses || (appState.courses ? appState.courses.length : 0);
+        const countTools = appState.tools ? appState.tools.length : 0;
+        const countTemplates = appState.templates ? appState.templates.length : 0;
+        const countProducts = s.kpiTotalProducts || (appState.products ? appState.products.length : 0);
+        const totalContentCount = countCourses + countTools + countTemplates + countProducts;
+
+        let pctCourses = 0;
+        let pctTools = 0;
+        let pctTemplates = 0;
+        let pctProducts = 0;
+
+        if (totalContentCount > 0) {
+          pctCourses = Math.round((countCourses / totalContentCount) * 100);
+          pctTools = Math.round((countTools / totalContentCount) * 100);
+          pctTemplates = Math.round((countTemplates / totalContentCount) * 100);
+          pctProducts = Math.max(0, 100 - (pctCourses + pctTools + pctTemplates));
+        }
+
+        const chartColors = ['#06B6D4', '#EC4899', '#22C55E', '#FACC15'];
+        const chartData = totalContentCount > 0
+          ? [countCourses, countTools, countTemplates, countProducts]
+          : [1];
+
         compositionChartInstance = new window.Chart(compCanvas, {
           type: 'doughnut',
           data: {
-            labels: ['Courses (17%)', 'Tools (14%)', 'Template (24%)', 'Market (45%)'],
+            labels: [
+              `Courses (${countCourses})`,
+              `Tools (${countTools})`,
+              `Template (${countTemplates})`,
+              `Market (${countProducts})`
+            ],
             datasets: [
               {
-                data: [17, 14, 24, 45],
-                backgroundColor: ['#06B6D4', '#EC4899', '#22C55E', '#FACC15'],
+                data: chartData,
+                backgroundColor: totalContentCount > 0 ? chartColors : [appState.colorMode === 'light' ? '#E2E8F0' : '#1E293B'],
                 borderWidth: 3,
                 borderColor: appState.colorMode === 'light' ? '#FFFFFF' : '#052233',
-                hoverOffset: 8
+                hoverOffset: totalContentCount > 0 ? 8 : 0
               }
             ]
           },
@@ -7458,7 +8540,17 @@
             maintainAspectRatio: false,
             cutout: '68%',
             plugins: {
-              legend: { display: false }
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function(context) {
+                    if (totalContentCount === 0) return ' Belum ada konten';
+                    const val = context.raw || 0;
+                    const pct = totalContentCount > 0 ? Math.round((val / totalContentCount) * 100) : 0;
+                    return ` ${context.label}: ${val} konten (${pct}%)`;
+                  }
+                }
+              }
             }
           }
         });
@@ -7475,6 +8567,9 @@
       if (!backdrop || !panel) return;
       panel.innerHTML = htmlContent;
       backdrop.classList.remove('hidden');
+      document.body.classList.add('hub-modal-open');
+      panel.scrollTop = 0;
+      backdrop.scrollTop = 0;
       if (window.lucide) window.lucide.createIcons();
       bindFileUploadInputs();
     }
@@ -7483,6 +8578,7 @@
     function closeModal() {
       const backdrop = document.getElementById('modal-backdrop');
       if (backdrop) backdrop.classList.add('hidden');
+      document.body.classList.remove('hub-modal-open');
     }
 
 
@@ -7782,10 +8878,13 @@
           </div>
           <p class="text-xs text-slate-600 mt-1 leading-relaxed">${escapeHtml(prod.description || 'Produk digital siap pakai lengkap dengan panduan instalasi.')}</p>
           ${destUrl ? `
-            <div class="mt-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-between gap-2">
-              <span class="text-xs text-slate-600 truncate">🔗 <strong>URL Tujuan:</strong> ${escapeHtml(destUrl)}</span>
-              <button type="button" data-action="open-product-url" data-id="${prod.id}" class="hub-btn px-3 py-1.5 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center gap-1 flex-shrink-0">
-                <span>Buka Link</span>
+            <div class="mt-3 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-slate-700 dark:text-slate-200 flex items-center gap-1.5">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-blue-500"></i>
+                <span>Tautan Demo Online</span>
+              </span>
+              <button type="button" data-action="open-product-url" data-id="${prod.id}" class="hub-btn px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center gap-1.5 flex-shrink-0 shadow-sm transition">
+                <span>Buka Link Demo</span>
                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               </button>
             </div>
@@ -8377,6 +9476,8 @@
         showToast('Logo dikembalikan ke ikon bawaan.', 'info');
       } else if (action === 'close-modal') {
         closeModal();
+      } else if (e.target && e.target.id === 'modal-backdrop') {
+        closeModal();
       } else if (action === 'toggle-guest-permission') {
         const key = btn.getAttribute('data-key');
         if (!appState.settings.guestPermissions) {
@@ -8455,11 +9556,11 @@
             return;
           }
           appState.cart.push({ ...prod, qty: 1 });
-          closeModal();
           renderApp();
           const cartBtn = document.getElementById('header-cart-btn');
           if (cartBtn) cartBtn.classList.add('animate-pop');
-          showToast(`"${prod.title}" ditambahkan ke keranjang!`, 'success');
+          // Langsung diteruskan membuka Keranjang Belanja Pembayaran
+          openCartModal();
         }
       } else if (action === 'demo-product') {
         openProductDemoModal(btn.getAttribute('data-id'));
@@ -8573,8 +9674,13 @@
         await upsertCollectionItemToBackend('orders', newOrder);
         appState.cart = [];
         closeModal();
-        renderApp();
-        showToast(`Pesanan dengan metode ${paymentMethodLabel} berhasil dibuat!`, 'success');
+        // Langsung masuk ke form konfirmasi pesanan kirim ke WhatsApp
+        navigateWithSkeleton('order-confirm');
+        showToast(`Pesanan ${newOrder.id} berhasil dibuat! Silakan kirim konfirmasi ke WhatsApp.`, 'success');
+        setTimeout(() => {
+          const formCard = document.querySelector('.order-confirm-form-panel');
+          if (formCard) formCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 400);
       } else if (action === 'open-notifications') {
         showToast(`Ada ${appState.notifications.length || 2} notifikasi sistem terbaru.`, 'info');
       } else if (action === 'toggle-order-status') {
@@ -9256,7 +10362,62 @@
       } else if (action === 'set-color-mode') {
         const targetMode = btn.getAttribute('data-mode') || (appState.colorMode === 'light' ? 'dark' : 'light');
         setColorMode(targetMode);
-      } else if (action === 'save-ai-api-key') {
+      } else if (action === 'apply-theme-preset') {
+        const presetKey = btn.getAttribute('data-preset');
+        const preset = THEME_COLOR_PRESETS[presetKey];
+        if (preset) {
+          appState.customTheme = { ...preset };
+          const fields = [
+            { key: 'textMain', id: 'text-main' },
+            { key: 'textMuted', id: 'text-muted' },
+            { key: 'surfaceCard', id: 'surface-card' },
+            { key: 'bgCanvas', id: 'bg-canvas' },
+            { key: 'borderColor', id: 'border-color' },
+            { key: 'accentColor', id: 'accent-color' }
+          ];
+          fields.forEach(f => {
+            const picker = document.getElementById(`picker-theme-${f.id}`);
+            const hex = document.getElementById(`hex-theme-${f.id}`);
+            if (picker && preset[f.key]) picker.value = preset[f.key];
+            if (hex && preset[f.key]) hex.value = preset[f.key];
+          });
+          applyCustomThemeColors(preset);
+          showToast(`Palet preset "${presetKey}" aktif secara live!`, 'info');
+        }
+        return;
+      }
+
+      if (action === 'save-custom-theme') {
+        const current = {
+          textMain: document.getElementById('hex-theme-text-main')?.value || document.getElementById('picker-theme-text-main')?.value || '#0F172A',
+          textMuted: document.getElementById('hex-theme-text-muted')?.value || document.getElementById('picker-theme-text-muted')?.value || '#64748B',
+          surfaceCard: document.getElementById('hex-theme-surface-card')?.value || document.getElementById('picker-theme-surface-card')?.value || '#FFFFFF',
+          bgCanvas: document.getElementById('hex-theme-bg-canvas')?.value || document.getElementById('picker-theme-bg-canvas')?.value || '#ECEEE7',
+          borderColor: document.getElementById('hex-theme-border-color')?.value || document.getElementById('picker-theme-border-color')?.value || '#1E293B',
+          accentColor: document.getElementById('hex-theme-accent-color')?.value || document.getElementById('picker-theme-accent-color')?.value || '#0284C7'
+        };
+        appState.customTheme = current;
+        try {
+          localStorage.setItem('lms_hub_custom_theme', JSON.stringify(current));
+        } catch (e) {}
+        applyCustomThemeColors(current);
+        showToast('✅ Kustomisasi warna tema berhasil disimpan!', 'success');
+        return;
+      }
+
+      if (action === 'reset-custom-theme') {
+        appState.customTheme = null;
+        try {
+          localStorage.removeItem('lms_hub_custom_theme');
+        } catch (e) {}
+        const defaults = getDefaultThemeColors();
+        applyCustomThemeColors(defaults);
+        renderApp();
+        showToast('🔄 Warna tema dikembalikan ke default!', 'info');
+        return;
+      }
+
+      if (action === 'save-ai-api-key') {
         const keyInput = document.getElementById('input-ai-api-key');
         if (keyInput) {
           saveAIApiKey(keyInput.value);
@@ -10684,6 +11845,35 @@ Link: ${shareUrl}`;
 
     // Live Auto-Calculate Harga Baru dari Harga Lama & Diskon (%), plus Live Thumbnail Preview & Dynamic Order Confirmation
     document.addEventListener('input', (e) => {
+      // Real-time theme color picker & hex input live synchronization
+      if (e.target && (e.target.classList.contains('theme-color-picker') || e.target.classList.contains('theme-color-hex'))) {
+        const targetKey = e.target.getAttribute('data-target');
+        const isPicker = e.target.classList.contains('theme-color-picker');
+        let val = e.target.value;
+
+        if (isPicker) {
+          const hexInput = document.getElementById(`hex-theme-${targetKey.replace(/[A-Z]/g, m => '-' + m.toLowerCase())}`);
+          if (hexInput) hexInput.value = val;
+        } else {
+          if (val && !val.startsWith('#')) val = '#' + val;
+          if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
+            const pickerInput = document.getElementById(`picker-theme-${targetKey.replace(/[A-Z]/g, m => '-' + m.toLowerCase())}`);
+            if (pickerInput) pickerInput.value = val;
+          }
+        }
+
+        const liveColors = {
+          textMain: document.getElementById('picker-theme-text-main')?.value || '#0F172A',
+          textMuted: document.getElementById('picker-theme-text-muted')?.value || '#64748B',
+          surfaceCard: document.getElementById('picker-theme-surface-card')?.value || '#FFFFFF',
+          bgCanvas: document.getElementById('picker-theme-bg-canvas')?.value || '#ECEEE7',
+          borderColor: document.getElementById('picker-theme-border-color')?.value || '#1E293B',
+          accentColor: document.getElementById('picker-theme-accent-color')?.value || '#0284C7'
+        };
+        appState.customTheme = liveColors;
+        applyCustomThemeColors(liveColors);
+      }
+
       const id = e.target?.id;
       if (id === 'wa-conf-order-id') {
         updateOrderConfirmCredentialsVisibility(e.target.value);
