@@ -2261,6 +2261,73 @@
       font-weight: 600 !important;
     }
 
+    /* --- FULL-VIEW 16:9 THUMBNAIL STAGE (PENUH 100% ANTI-TERPOTONG) --- */
+    .hub-thumb-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #0F172A;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+    }
+    #lms-app-wrapper[data-color-mode="light"] .hub-thumb-stage {
+      background-color: #E2E8F0 !important;
+      border: none !important;
+      border-bottom: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 0 !important;
+    }
+    .hub-thumb-stage.hub-thumb-stage-modal {
+      border-radius: 1rem !important;
+      border: 1.5px solid rgba(148, 163, 184, 0.35) !important;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .hub-thumb-stage.hub-thumb-stage-modal {
+      border: 1.5px solid var(--theme-border-color, #1E293B) !important;
+      border-radius: 1rem !important;
+    }
+    .hub-thumb-stage img.hub-thumb-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(18px);
+      opacity: 0.38;
+      transform: scale(1.08);
+      pointer-events: none;
+    }
+    .hub-thumb-stage img.hub-thumb-main {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .hub-card:hover .hub-thumb-stage img.hub-thumb-main {
+      transform: scale(1.02);
+    }
+    .thumb-size-hint {
+      font-size: 11px;
+      line-height: 1.45;
+      margin-top: 6px;
+      padding: 6px 10px;
+      border-radius: 0.65rem;
+      background: rgba(14, 165, 233, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.30);
+      color: #BAE6FD;
+      font-weight: 600;
+    }
+    #lms-app-wrapper[data-color-mode="light"] .thumb-size-hint,
+    body[data-color-mode="light"] .thumb-size-hint {
+      background: #EFF6FF !important;
+      border: 1px solid #93C5FD !important;
+      color: #1E40AF !important;
+    }
+
   </style>
 </head>
 <body>
@@ -4736,19 +4803,23 @@
           ${appState.products.map(prod => `
             <div class="hub-card bg-white rounded-2xl border border-slate-200/90 overflow-hidden flex flex-col justify-between shadow-sm">
               <div>
-                <div class="relative h-36 bg-slate-100 overflow-hidden">
+                <!-- Thumbnail Penuh 16:9 (1280x720 px) Tanpa Terpotong -->
+                <div class="hub-thumb-stage">
                   ${(() => {
                     const fallbackSvg = createProductThumbnailSVG(prod.title, '#2563EB', '#1D4ED8', '#2563EB');
                     const finalThumb = normalizeImageUrl(prod.thumbnail) || fallbackSvg;
-                    return `<img src="${finalThumb}" alt="${escapeHtml(prod.title)}" referrerpolicy="no-referrer" loading="lazy" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='${fallbackSvg}';" />`;
+                    return `
+                      <img src="${finalThumb}" aria-hidden="true" class="hub-thumb-bg" onerror="this.style.display='none';" />
+                      <img src="${finalThumb}" alt="${escapeHtml(prod.title)}" referrerpolicy="no-referrer" loading="lazy" class="hub-thumb-main" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
+                    `;
                   })()}
                   ${prod.badge ? `
-                    <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-lg bg-red-500 text-white font-extrabold text-[11px] shadow">
+                    <span class="absolute top-2.5 left-2.5 z-20 px-2.5 py-0.5 rounded-lg bg-red-500 text-white font-extrabold text-[11px] shadow">
                       ${escapeHtml(prod.badge)}
                     </span>
                   ` : ''}
                   ${Number(prod.discountPercent) > 0 ? `
-                    <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-lg bg-emerald-500 text-white font-extrabold text-[11px] shadow">
+                    <span class="absolute top-2.5 right-2.5 z-20 px-2.5 py-0.5 rounded-lg bg-emerald-500 text-white font-extrabold text-[11px] shadow">
                       -${Number(prod.discountPercent)}%
                     </span>
                   ` : ''}
@@ -5094,10 +5165,15 @@
               <p class="text-xs text-slate-500">Akses modul video dan panduan teknis langkah demi langkah.</p>
             </div>
             ${isAdmin ? `
-              <button type="button" data-action="open-add-course" class="hub-btn px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-xs flex items-center gap-2 shadow-sm">
-                <i data-lucide="plus" class="w-4 h-4"></i>
-                <span>Tambah Course Baru</span>
-              </button>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1.5 rounded-xl bg-blue-50 text-blue-700 border border-blue-200/80 text-[11px] font-bold inline-flex items-center gap-1.5">
+                  <span>📐 Ukuran Thumbnail: <strong>1280 × 720 px (16:9)</strong></span>
+                </span>
+                <button type="button" data-action="open-add-course" class="hub-btn px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-xs flex items-center gap-2 shadow-sm">
+                  <i data-lucide="plus" class="w-4 h-4"></i>
+                  <span>Tambah Course Baru</span>
+                </button>
+              </div>
             ` : ''}
           </div>
 
@@ -5109,13 +5185,17 @@
               return `
               <div class="hub-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm flex flex-col justify-between">
                 <div>
-                  <div class="relative h-40 bg-slate-100 overflow-hidden border-b border-slate-100">
+                  <!-- Thumbnail Penuh 16:9 (1280x720 px) Tanpa Terpotong -->
+                  <div class="hub-thumb-stage">
                     ${(() => {
                       const fallbackSvg = createProductThumbnailSVG(c.title, '#2563EB', '#4F46E5', '#3B82F6');
                       const finalThumb = normalizeImageUrl(c.thumbnail) || fallbackSvg;
-                      return `<img src="${finalThumb}" alt="${escapeHtml(c.title)}" referrerpolicy="no-referrer" loading="lazy" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='${fallbackSvg}';" />`;
+                      return `
+                        <img src="${finalThumb}" aria-hidden="true" class="hub-thumb-bg" onerror="this.style.display='none';" />
+                        <img src="${finalThumb}" alt="${escapeHtml(c.title)}" referrerpolicy="no-referrer" loading="lazy" class="hub-thumb-main" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
+                      `;
                     })()}
-                    <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                    <div class="absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2">
                       <span class="px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-md text-blue-700 font-bold text-xs shadow-sm">${escapeHtml(c.category)}</span>
                       <span class="text-xs font-semibold text-emerald-700 bg-emerald-50/95 backdrop-blur-md px-2.5 py-0.5 rounded-full shadow-sm">${escapeHtml(c.status || 'Aktif')}</span>
                     </div>
@@ -5185,14 +5265,14 @@
               const destUrl = t.targetUrl || '';
               return `
               <div class="hub-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm flex flex-col justify-between">
-                <!-- Thumbnail Penuh (Full View 100% Tanpa Terpotong) -->
-                <div class="relative w-full aspect-video max-h-64 sm:max-h-72 bg-slate-950/80 overflow-hidden border-b border-slate-100/10 flex items-center justify-center">
+                <!-- Thumbnail Penuh 16:9 (1280x720 px) Tanpa Terpotong -->
+                <div class="hub-thumb-stage">
                   ${(() => {
                     const fallbackSvg = createProductThumbnailSVG(t.name, '#7C3AED', '#9333EA', '#8B5CF6');
                     const finalThumb = normalizeImageUrl(t.thumbnail) || fallbackSvg;
                     return `
-                      <img src="${finalThumb}" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover filter blur-lg opacity-30 scale-105 pointer-events-none" />
-                      <img src="${finalThumb}" alt="${escapeHtml(t.name)}" referrerpolicy="no-referrer" loading="lazy" class="relative z-10 w-full h-full object-contain p-2 transition-transform duration-300 hover:scale-[1.02]" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
+                      <img src="${finalThumb}" aria-hidden="true" class="hub-thumb-bg" onerror="this.style.display='none';" />
+                      <img src="${finalThumb}" alt="${escapeHtml(t.name)}" referrerpolicy="no-referrer" loading="lazy" class="hub-thumb-main" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
                     `;
                   })()}
                   <span class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-md text-purple-300 font-bold text-[11px] border border-purple-400/30 shadow-sm">
@@ -5257,13 +5337,17 @@
               const destUrl = tp.targetUrl || '';
               return `
               <div class="hub-card bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm flex flex-col justify-between">
-                <div class="relative h-36 bg-slate-100 overflow-hidden border-b border-slate-100">
+                <!-- Thumbnail Penuh 16:9 (1280x720 px) Tanpa Terpotong -->
+                <div class="hub-thumb-stage">
                   ${(() => {
                     const fallbackSvg = createProductThumbnailSVG(tp.title, '#059669', '#0D9488', '#10B981');
                     const finalThumb = normalizeImageUrl(tp.thumbnail) || fallbackSvg;
-                    return `<img src="${finalThumb}" alt="${escapeHtml(tp.title)}" referrerpolicy="no-referrer" loading="lazy" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='${fallbackSvg}';" />`;
+                    return `
+                      <img src="${finalThumb}" aria-hidden="true" class="hub-thumb-bg" onerror="this.style.display='none';" />
+                      <img src="${finalThumb}" alt="${escapeHtml(tp.title)}" referrerpolicy="no-referrer" loading="lazy" class="hub-thumb-main" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
+                    `;
                   })()}
-                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-md text-emerald-700 font-bold text-[11px] shadow-sm">
+                  <span class="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-md text-emerald-700 font-bold text-[11px] shadow-sm">
                     ${escapeHtml(tp.fileType)}
                   </span>
                 </div>
@@ -8858,7 +8942,12 @@
           ${(() => {
             const fallbackSvg = createProductThumbnailSVG(prod.title, '#4F46E5', '#7C3AED', '#4F46E5');
             const finalThumb = normalizeImageUrl(prod.thumbnail) || fallbackSvg;
-            return `<img src="${finalThumb}" alt="${escapeHtml(prod.title)}" referrerpolicy="no-referrer" loading="lazy" class="w-full h-44 object-cover rounded-2xl mb-4 border border-slate-200" onerror="this.onerror=null; this.src='${fallbackSvg}';" />`;
+            return `
+              <div class="hub-thumb-stage hub-thumb-stage-modal mb-4">
+                <img src="${finalThumb}" aria-hidden="true" class="hub-thumb-bg" onerror="this.style.display='none';" />
+                <img src="${finalThumb}" alt="${escapeHtml(prod.title)}" referrerpolicy="no-referrer" loading="lazy" class="hub-thumb-main" onerror="this.onerror=null; this.src='${fallbackSvg}';" />
+              </div>
+            `;
           })()}
           <div class="flex items-center justify-between gap-2">
             <span class="px-2.5 py-0.5 rounded-lg bg-indigo-50 text-indigo-700 font-bold text-xs">${escapeHtml(prod.category)}</span>
@@ -10212,6 +10301,7 @@
                     <input type="text" id="new-prod-thumb" placeholder="https://drive.google.com/... atau URL foto" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white" />
                   </div>
                 </div>
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <p class="text-[11px] text-cyan-300/80 mt-1">💡 Mendukung Google Drive (Akses Publik), Unsplash, Dropbox, direct link (.jpg/.png), atau upload file langsung dari HP/PC.</p>
               </div>
               <div>
@@ -10274,6 +10364,7 @@
                   </button>
                 </div>
                 <input type="text" id="new-crs-thumb" placeholder="https://contoh.com/thumbnail-course.jpg atau klik Generate AI" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="new-crs-thumb-preview" class="mt-2 hidden rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner"></div>
               </div>
               <div>
@@ -10332,6 +10423,7 @@
                   </button>
                 </div>
                 <input type="text" id="new-tool-thumb" placeholder="https://contoh.com/thumbnail-tool.jpg atau klik Generate AI" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="new-tool-thumb-preview" class="mt-2 hidden rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner"></div>
               </div>
               <div>
@@ -10453,6 +10545,7 @@
                   </button>
                 </div>
                 <input type="text" id="new-tpl-thumb" placeholder="https://contoh.com/thumbnail-template.jpg atau klik Generate AI" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="new-tpl-thumb-preview" class="mt-2 hidden rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner"></div>
               </div>
               <div>
@@ -11451,6 +11544,7 @@ Link: ${shareUrl}`;
                   </button>
                 </div>
                 <input type="text" id="edit-crs-thumb" value="${escapeHtml(rawThumb)}" placeholder="https://contoh.com/thumbnail-course.jpg (Kosongkan untuk auto-thumbnail)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="edit-crs-thumb-preview" class="mt-2 ${rawThumb ? '' : 'hidden'} rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner">
                   ${rawThumb ? `<img src="${normalizeImageUrl(rawThumb)}" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover filter blur-lg opacity-25 pointer-events-none" /><img src="${normalizeImageUrl(rawThumb)}" alt="Preview" class="relative z-10 w-full h-full object-contain p-1.5" />` : ''}
                 </div>
@@ -11508,6 +11602,7 @@ Link: ${shareUrl}`;
                   </button>
                 </div>
                 <input type="text" id="edit-tool-thumb" value="${escapeHtml(rawThumb)}" placeholder="https://contoh.com/thumbnail-tool.jpg (Kosongkan untuk auto-thumbnail)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="edit-tool-thumb-preview" class="mt-2 ${rawThumb ? '' : 'hidden'} rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner">
                   ${rawThumb ? `<img src="${normalizeImageUrl(rawThumb)}" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover filter blur-lg opacity-25 pointer-events-none" /><img src="${normalizeImageUrl(rawThumb)}" alt="Preview" class="relative z-10 w-full h-full object-contain p-1.5" />` : ''}
                 </div>
@@ -11564,6 +11659,7 @@ Link: ${shareUrl}`;
                   </button>
                 </div>
                 <input type="text" id="edit-tpl-thumb" value="${escapeHtml(rawThumb)}" placeholder="https://contoh.com/thumbnail-template.jpg (Kosongkan untuk auto-thumbnail)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <div id="edit-tpl-thumb-preview" class="mt-2 ${rawThumb ? '' : 'hidden'} rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-950 aspect-video max-h-40 flex items-center justify-center relative shadow-inner">
                   ${rawThumb ? `<img src="${normalizeImageUrl(rawThumb)}" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover filter blur-lg opacity-25 pointer-events-none" /><img src="${normalizeImageUrl(rawThumb)}" alt="Preview" class="relative z-10 w-full h-full object-contain p-1.5" />` : ''}
                 </div>
@@ -11700,6 +11796,7 @@ Link: ${shareUrl}`;
                     <input type="text" id="edit-prod-thumb" value="${escapeHtml(rawThumb)}" placeholder="https://drive.google.com/... atau URL foto" class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white" />
                   </div>
                 </div>
+                <div class="thumb-size-hint">📐 <strong>Ukuran Ideal Thumbnail:</strong> 1280 × 720 px (Rasio <strong>16:9</strong> — standar YouTube/Canva, atau 1920 × 1080 px) agar gambar tampil penuh 100% tanpa terpotong.</div>
                 <p class="text-[11px] text-cyan-300/80 mt-1">💡 Mendukung Google Drive (Akses Publik), Unsplash, Dropbox, direct link (.jpg/.png), atau upload file langsung dari HP/PC.</p>
               </div>
               <div>
